@@ -1,0 +1,135 @@
+{
+  "property": {
+    "name": "Keith Family Ranch",
+    "subtitle": "La Plata County, CO (Ignacio) \u00b7 230\u00b1 Acres",
+    "address": "7345 Hwy 151, Ignacio, CO 81137",
+    "acres": 230,
+    "acresLabel": "230\u00b1 Acres",
+    "price": "$1,950,000",
+    "county": "La Plata County, CO",
+    "brokerage": "Hayden Outdoors",
+    "brokerName": "Colton J.",
+    "listingUrl": "https://www.haydenoutdoors.com/land-for-sale/keith-family-ranch/",
+    "elevationRangeFt": [
+      6495,
+      6778
+    ],
+    "highestPeakFt": 11594,
+    "parcelsCount": 1,
+    "usfsDistanceMiles": 4.2
+  },
+  "origin": {
+    "lon": -107.525888,
+    "lat": 37.074958,
+    "mPerDegLon": 88924.3049261474,
+    "mPerDegLat": 110980.05471715062,
+    "baseElevationM": 1988.34
+  },
+  "inner": {
+    "minE": -2880.0,
+    "maxE": 2880.0,
+    "minN": -2880.0,
+    "maxN": 2880.0,
+    "nx": 769,
+    "nz": 769,
+    "step": 7.5,
+    "minElevM": 1940.6868896484375,
+    "maxElevM": 2321.2607421875
+  },
+  "outer": {
+    "minE": -36000.0,
+    "maxE": 36000.0,
+    "minN": -23040.0,
+    "maxN": 41760.0,
+    "nx": 801,
+    "nz": 721,
+    "step": 90.0,
+    "minElevM": 1748.8280029296875,
+    "maxElevM": 3533.826416015625,
+    "holeCol0": 368,
+    "holeCol1": 432,
+    "holeRow0": 432,
+    "holeRow1": 496
+  },
+  "chm": {
+    "size": 512,
+    "maxHeightM": 30.0
+  },
+  "stats": {
+    "treeCount": 21512,
+    "hydroSegments": 3647,
+    "roadsCount": 978,
+    "buildingsCount": 37
+  },
+  "qualityAudit": {
+    "totalTrees": 21512,
+    "onRanchTrees": 2512,
+    "pinyonTrees": 9586,
+    "juniperTrees": 8102,
+    "ponderosaTrees": 3301,
+    "cottonwoodTrees": 523,
+    "waterPolygonsChecked": 2475,
+    "waterLinesChecked": 3972,
+    "roofsChecked": 966,
+    "crownsTouchingWaterPolygons": 0,
+    "crownsTouchingWaterLines": 0,
+    "crownsTouchingRoofs": 0
+  },
+  "anchors": {
+    "usfsBorder": [
+      -3922.6,
+      28304.6
+    ],
+    "headquarters": [
+      -139.4,
+      196.6
+    ],
+    "highCountry": [
+      585.0,
+      -97.5
+    ],
+    "pineRiverCanal": [
+      -48.7,
+      -116.6
+    ],
+    "ignacioTown": [
+      -9533.8,
+      4443.9
+    ],
+    "bayfieldTown": [
+      -6421.4,
+      16718.3
+    ],
+    "durangoTown": [
+      -31498.1,
+      22234.0
+    ],
+    "chimneyRock": [
+      19811.3,
+      12678.6,
+      7692
+    ],
+    "vallecitoReservoir": [
+      -3033.4,
+      36073.2
+    ],
+    "navajoLake": [
+      6748.3,
+      -11648.2
+    ],
+    "tiffanyPeak": [
+      -2316.7,
+      -7023.7,
+      6977
+    ]
+  },
+  "sources": [
+    "USGS 3DEP 1/3 arc-second DEM",
+    "USGS / USDA NAIP orthoimagery",
+    "La Plata County GIS (parcel, ditches, structures, tribal and public lands)",
+    "MRLC NLCD 2021",
+    "USGS NHD and OpenStreetMap water",
+    "USGS National Map Transportation",
+    "FEMA / ORNL USA Structures"
+  ]
+}
